@@ -6,10 +6,10 @@
 
 ## **ServerEdit Modules**  
 ### * **CraftScript**  
-### * * **Conditions**  
-### * * **Invokers**  
-### * * * **Default Invokers**  
-### * * * **Minecraft Invokers**  
-### * * **Events**  
-### * * * **Default Events**  
-### * * * **Minecraft Events**  
+### * **Conditions**  
+### * **Invokers**  
+### * **Default Invokers**  
+### * **Minecraft Invokers**  
+### * **Events**  
+### * **Default Events**  
+### * **Minecraft Events**  
