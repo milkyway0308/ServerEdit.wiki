@@ -1,6 +1,6 @@
 # Welcome to ServerEdit Wiki!  
-## I will navigate you to ServerEdit module docs.
-## Let me see..
+Alt-H2 I will navigate you to ServerEdit module 
+Alt-H2 Let me see..
 
 ## **ServerEdit Modules**  
 ### * **CraftScript**  
