@@ -7,7 +7,7 @@
 #### &nbsp;&nbsp;&nbsp;&nbsp;* **Conditions**  
 #### &nbsp;&nbsp;&nbsp;&nbsp;* **Invokers**  
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- **Default Invokers**  
-#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Minecraft Invokers**  
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- **Minecraft Invokers**  
 #### &nbsp;&nbsp;&nbsp;&nbsp;* **Events**  
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- **Default Events**  
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- **Minecraft Events**  
