@@ -1,6 +1,8 @@
 # Welcome to ServerEdit Wiki!  
-###              I will navigate you to ServerEdit module 
-###              Let me see..
+###
+I will navigate you to ServerEdit module 
+###
+Let me see..
 
 ## **ServerEdit Modules**  
 ### * **CraftScript**  
