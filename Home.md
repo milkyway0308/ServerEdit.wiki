@@ -1,6 +1,4 @@
 # Welcome to ServerEdit Wiki!  
-
-***  
 ## I will navigate you to ServerEdit module docs.  
 ## Let me see..  
 
